@@ -29,7 +29,7 @@
 adb install -r 交付/幻兽攻略_v1.1.1.apk
 ```
 
-也可以把 APK 传到手机后直接安装（需要允许安装未知来源应用）。
+也可以把 APK 传到手机后直接安装（需要允许安装未知来源应用），或从 [Releases](https://github.com/young-game730/hsahc-guide/releases/tag/v1.1.1) 下载同一 APK 与 SHA-256 文件。
 
 > **签名说明：** 仓库内的 APK 使用本机 debug keystore 签名，方便侧载测试；不同签名的安装包不能互相覆盖升级。正式公开分发前，请用自己的签名密钥重新构建。
 
