@@ -1,0 +1,13 @@
+# 统一换行符，保证 gradlew 在 Linux/macOS 可执行
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# 二进制资源
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.apk binary
+*.jar binary
+*.zip binary
+*.keystore binary

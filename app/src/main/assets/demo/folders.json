@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "folders": [
+    {"id": "f_newbie", "name": "新手入门", "parentId": null, "sort": 0, "color": "#2F7D6D", "createdAt": 1765000000000},
+    {"id": "f_main", "name": "主地图", "parentId": null, "sort": 1, "color": "#2D7F9A", "createdAt": 1765000000100},
+    {"id": "f_main_wonder", "name": "奇迹与建筑", "parentId": "f_main", "sort": 0, "color": "#4C6FB1", "createdAt": 1765000000200},
+    {"id": "f_hotpot", "name": "火锅岛", "parentId": null, "sort": 2, "color": "#C06B35", "createdAt": 1765000000300},
+    {"id": "f_hotpot_unlock", "name": "开图顺序", "parentId": "f_hotpot", "sort": 0, "color": "#9A5B9E", "createdAt": 1765000000400},
+    {"id": "f_qingqiu", "name": "青丘", "parentId": null, "sort": 3, "color": "#7A7A2E", "createdAt": 1765000000500}
+  ]
+}
